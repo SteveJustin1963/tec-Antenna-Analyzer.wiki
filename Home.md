@@ -50,6 +50,19 @@ Metamaterials have been an active area of research in recent years and it's stil
 
 It is worth noting that metamaterials are not a "free energy" or "over unity" theories, and they don't aim to generate more energy than is input into a system. They are a way to control and manipulate the electromagnetic waves in a way that can lead to more efficient and versatile antenna designs.
 
+## The mathematics 
+used to model and analyze metamaterials is primarily based on electromagnetic theory and wave propagation. The behavior of electromagnetic waves in metamaterials can be described using Maxwell's equations, which are a set of partial differential equations that describe the relationship between electric and magnetic fields and their sources.
+
+## Effective medium
+The key mathematical concept used in the analysis of metamaterials is the concept of a "effective medium" which is a mathematical model that describes the overall behavior of the metamaterials as a single, homogeneous material. Effective medium theory is used to calculate the effective permittivity (related to the electric field) and the effective permeability (related to the magnetic field) of the metamaterial. These effective parameters can be used to predict how the metamaterial will interact with electromagnetic waves.
+
+## scattering matrix
+Another mathematical tool that is used in the analysis of metamaterials is the scattering matrix. The scattering matrix is a matrix that describes how electromagnetic waves are scattered by the metamaterial. It can be used to calculate the transmission and reflection of electromagnetic waves at different angles of incidence, and it can be used to predict the radiation pattern of an antenna made from a metamaterial.
+
+## Finite-difference time-domain (FDTD) and the Finite-element method (FEM) 
+are numerical methodologies used to simulate and analyze the electromagnetic properties of metamaterials. They allow to include the geometrical details and the non-linearity of the metamaterials and to calculate the distribution of the electromagnetic fields over space and time.
+
+Overall, metamaterials are a highly interdisciplinary field and the mathematical tools used to analyze them are drawn from a variety of fields such as electromagnetism, wave propagation, numerical methods and optimization.
 
 ## Ref
 - https://en.wikipedia.org/wiki/Antenna_tuner
