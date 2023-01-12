@@ -1,6 +1,6 @@
-## signal generator 
+## Signal generator 
 An antenna analyzer is basically a signal generator with a VFO that sends a signal to the attached load and a readout that displays a set of results. Analyzers are generally used by people who are building antennas. It's a tool that helps you physically tune an antenna and check the entire antenna system.
-## antenna resonance
+## Antenna resonance
 How do you measure antenna resonance? In common with other measurements for measuring the resonant frequency of a tuned circuit the basic idea is to couple the coil of the meter to the circuit under test. When the meter is tuned to the resonant frequency of the antenna then the meter current will dip.
 ## SWR meter
 Do I need an SWR meter? To tune your antenna, you will need to use a SWR meter. This device is attached between your antenna and radio. This device measures the amount of signal being reflected into your transmitter to help you measure the quality of your outgoing broad cast as well as any potential threat to your radio.
@@ -8,7 +8,7 @@ Do I need an SWR meter? To tune your antenna, you will need to use a SWR meter. 
 What does SWR mean? Standing-wave ratio (SWR) is a mathematical expression of the non-uniformity of an electromagnetic field (EM field) on a transmission line such as coaxial cable. Usually, SWR is defined as the ratio of the maximum radio-frequency (RF) voltage to the minimum RF voltage along the line.
 ## Power
 How is antenna power measured? The general approach to antenna tests is to position a known transmitter and antenna at a known distance away from the tested antenna. The tested antenna is connected to a known receiver. The magnitude of the transmitter output is known, as is the loss of any cabling.
-## peaking circuit
+## Peaking circuit
 What is meant by peaking circuit? A circuit used to improve the high-frequency response of a broad-band amplifier; in shunt peaking, a small coil is placed in series with the anode load; in series peaking, the coil is placed in series with the grid of the following stage.
 
 What are peak detectors? A peak detector is a series connection of a diode and a capacitor outputting a DC voltage equal to the peak value of the applied AC signal. 
@@ -27,12 +27,12 @@ Z= 1/(jωC)
 ```
 where Z is impedance in ohms, ω is the angular frequency in radians per second, and C is the capacitance in farads. Or reads it off a calibrated meter or a digital display. 
 
-## network analyzers
+## Network analyzers
 Professional instruments of this type are usually called network analyzers. Modern analyzers do not require the operator to adjust any R and X knobs as with the bridge-type analyzers. Many of these instruments have the ability to automatically sweep the frequency over a wide range and then plot the antenna characteristics on a graphical display. Doing this with a manually-operated bridge would be time consuming, requiring one to change the frequency and adjust the knobs at each frequency for a match.
 
 
 
-## fringe theories and speculative ideas 
+## Fringe theories and speculative ideas 
 related to new antenna designs; several have been proposed over the years. Some of these ideas fall under the category of "free energy" or "over unity" theories, which propose ways to generate more energy than is input into a system.
 
 One such idea is the "Tesla antenna," named after the inventor and electrical engineer Nikola Tesla. The idea behind the Tesla antenna is that it can harness energy from the vacuum of space, also known as zero-point energy, and use it to generate electrical power. This idea is not supported by mainstream physics and is considered to be a pseudoscience.
@@ -50,13 +50,13 @@ Metamaterials have been an active area of research in recent years and it's stil
 
 It is worth noting that metamaterials are not a "free energy" or "over unity" theories, and they don't aim to generate more energy than is input into a system. They are a way to control and manipulate the electromagnetic waves in a way that can lead to more efficient and versatile antenna designs.
 
-## The mathematics 
+## Mathematics 
 used to model and analyze metamaterials is primarily based on electromagnetic theory and wave propagation. The behavior of electromagnetic waves in metamaterials can be described using Maxwell's equations, which are a set of partial differential equations that describe the relationship between electric and magnetic fields and their sources.
 
 ## Effective medium
 The key mathematical concept used in the analysis of metamaterials is the concept of a "effective medium" which is a mathematical model that describes the overall behavior of the metamaterials as a single, homogeneous material. Effective medium theory is used to calculate the effective permittivity (related to the electric field) and the effective permeability (related to the magnetic field) of the metamaterial. These effective parameters can be used to predict how the metamaterial will interact with electromagnetic waves.
 
-## scattering matrix
+## Scattering matrix
 Another mathematical tool that is used in the analysis of metamaterials is the scattering matrix. The scattering matrix is a matrix that describes how electromagnetic waves are scattered by the metamaterial. It can be used to calculate the transmission and reflection of electromagnetic waves at different angles of incidence, and it can be used to predict the radiation pattern of an antenna made from a metamaterial.
 
 ## Finite-difference time-domain (FDTD) and the Finite-element method (FEM) 
