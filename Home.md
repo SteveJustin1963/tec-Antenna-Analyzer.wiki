@@ -1,5 +1,5 @@
-## fringe theories and speculative ideas related to new antenna designs;
-several have been proposed over the years. Some of these ideas fall under the category of "free energy" or "over unity" theories, which propose ways to generate more energy than is input into a system.
+## fringe theories and speculative ideas 
+related to new antenna designs; several have been proposed over the years. Some of these ideas fall under the category of "free energy" or "over unity" theories, which propose ways to generate more energy than is input into a system.
 
 One such idea is the "Tesla antenna," named after the inventor and electrical engineer Nikola Tesla. The idea behind the Tesla antenna is that it can harness energy from the vacuum of space, also known as zero-point energy, and use it to generate electrical power. This idea is not supported by mainstream physics and is considered to be a pseudoscience.
 
