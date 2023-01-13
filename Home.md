@@ -48,13 +48,33 @@ In the case of a dip meter, the measurement is based on the current flowing thro
 At the resonant frequency of the circuit, the inductive reactance Xl and the capacitive reactance Xc are equal, and the current flowing through the coil is at a minimum.
 
 
-## Power
-How is antenna power measured? The general approach to antenna tests is to position a known transmitter and antenna at a known distance away from the tested antenna. The tested antenna is connected to a known receiver. The magnitude of the transmitter output is known, as is the loss of any cabling.
+## Power measurement 
+is the process of determining the amount of power that is being radiated or received by an antenna. The general approach to measuring antenna power is to use a known transmitter and antenna at a known distance away from the tested antenna. The tested antenna is then connected to a known receiver. By measuring the power received by the receiver and taking into account the loss of any cabling or other transmission lines, the effective radiated power (ERP) or the effective isotropic radiated power (EIRP) of the antenna can be calculated.
+
+There are several methods for measuring antenna power, including:
+- Using a power meter: This method involves connecting a power meter between the transmitter and the antenna, and measuring the power output at the transmitter. This method is useful for measuring the total power output of a transmitter, but it does not take into account any losses that may occur in the transmission line or the antenna itself.
+- Using a spectrum analyzer: This method involves connecting a spectrum analyzer between the transmitter and the antenna, and measuring the power output at various frequencies. This method is useful for measuring the frequency response of the antenna and identifying any resonant frequencies.
+- Using a field strength meter: This method involves positioning a field strength meter at a known distance away from the tested antenna, and measuring the power received by the field strength meter. This method is useful for measuring the ERP or EIRP of the antenna.
+
+
 ## Peaking circuit
-What is meant by peaking circuit? A circuit used to improve the high-frequency response of a broad-band amplifier; in shunt peaking, a small coil is placed in series with the anode load; in series peaking, the coil is placed in series with the grid of the following stage.
+is a circuit used to improve the high-frequency response of a broad-band amplifier. There are two main types of peaking circuits: shunt peaking and series peaking.
+- Shunt peaking: This type of peaking circuit involves placing a small coil in series with the anode load. The coil is typically made of a high-quality inductor. This type of peaking circuit is used to improve the high-frequency response of an amplifier by compensating for the loss of high-frequency energy caused by the capacitance of the anode load.
+- Series peaking: This type of peaking circuit involves placing a small coil in series with the grid of the following stage. The coil is typically made of a high-quality inductor. This type of peaking circuit is used to improve the high-frequency response of an amplifier by compensating for the loss of high-frequency energy caused by the capacitance of the grid of the following stage.
+
+In both cases, the coil is carefully tuned to the desired frequency range and the circuit is adjusted to achieve the desired high-frequency response. Peaking circuit is a simple and effective way to improve the high-frequency response of a broad-band amplifier.
 
 # Peak detectors
-is a series connection of a diode and a capacitor outputting a DC voltage equal to the peak value of the applied AC signal. 
+is a circuit that is used to detect the peak value of an AC signal. It is typically composed of a diode and a capacitor connected in series. The diode is used to rectify the AC signal, allowing only the positive half-cycles to pass through and charging the capacitor. The capacitor acts as a storage element, holding the charge and outputting a DC voltage that is equal to the peak value of the applied AC signal.
+
+The working principle of a peak detector is based on the fact that the diode only conducts current during the positive half-cycle of the input AC signal. During this time, the diode is forward-biased and allows current to flow, charging the capacitor. When the input signal changes to negative half-cycle, the diode becomes reverse-biased and no current flows, the capacitor holds the charge, and the voltage across it remains constant. This voltage across the capacitor is equal to the peak value of the input AC signal.
+
+The time constant of the circuit is determined by the value of the capacitor and the resistance in the circuit. A larger value of the capacitor will result in a longer time constant, and therefore, the circuit will respond more slowly to changes in the input signal. Similarly, a smaller value of the capacitor will result in a shorter time constant and faster response time.
+
+Peak detectors have a wide range of applications, such as measuring the peak value of a signal, clipping a signal, and voltage level detection. They are commonly used in radio communications, power supplies, and audio processing circuits.
+
+It's worth noting that peak detectors can be designed to work with different types of signals and for different applications, for example, there are peak detectors designed for high-frequency signals, low-frequency signals, and for specific applications such as audio processing. The choice of the diode, capacitor and the circuit design will depend on the specific application and the requirements of the circuit.
+
 
 ## Complex voltage and current 
 - Complex voltage and current meters. A second type of antenna analyzer measures the complex voltage across and current into the antenna. Voltage and current in complex form include the following:
